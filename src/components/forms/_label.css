@@ -1,0 +1,21 @@
+/**
+ * ParajanovCS — Label
+ * Uses: --ls-gap, --ls-text (ThamanyanLS)
+ *       --text, --text-muted (SaryanTS)
+ */
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ls-gap, 0.5rem);
+}
+
+.label-text {
+  font-size: var(--ls-text, 1rem);
+  color: var(--text, #f5f5f5);
+}
+
+.label-alt {
+  font-size: calc(var(--ls-text, 1rem) * 0.875);
+  color: var(--text-muted, #a3a3a3);
+}

@@ -1,0 +1,77 @@
+/**
+ * ParajanovCS — Checkbox
+ * Uses: --ls-space, --ls-radius, --ls-border (ThamanyanLS)
+ *       --primary, --secondary, --border (SaryanTS)
+ */
+
+.checkbox {
+  width: calc(var(--ls-space, 1rem) * 1.25);
+  height: calc(var(--ls-space, 1rem) * 1.25);
+  border: var(--ls-border, 1px) solid var(--border, #333);
+  border-radius: var(--ls-radius, 0.375rem);
+  background-color: var(--bg, #0f0f0f);
+  cursor: pointer;
+  appearance: none;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.checkbox:focus-visible {
+  outline: 2px solid var(--primary, #6366f1);
+  outline-offset: 2px;
+}
+
+.checkbox:checked {
+  background-color: var(--primary, #6366f1);
+  border-color: var(--primary, #6366f1);
+}
+
+.checkbox:checked::after {
+  content: "";
+  width: 0.35em;
+  height: 0.6em;
+  border: solid var(--bg, #0f0f0f);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 0.15em;
+}
+
+.checkbox:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Variants */
+.checkbox-primary:checked {
+  background-color: var(--primary, #6366f1);
+  border-color: var(--primary, #6366f1);
+}
+
+.checkbox-secondary:checked {
+  background-color: var(--secondary, #8b5cf6);
+  border-color: var(--secondary, #8b5cf6);
+}
+
+/* Sizes */
+.checkbox-sm {
+  width: calc(var(--ls-space, 1rem) * 1);
+  height: calc(var(--ls-space, 1rem) * 1);
+}
+
+.checkbox-sm:checked::after {
+  width: 0.3em;
+  height: 0.5em;
+}
+
+.checkbox-lg {
+  width: calc(var(--ls-space, 1rem) * 1.5);
+  height: calc(var(--ls-space, 1rem) * 1.5);
+}
+
+.checkbox-lg:checked::after {
+  width: 0.4em;
+  height: 0.7em;
+}

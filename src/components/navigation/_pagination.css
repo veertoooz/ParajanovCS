@@ -1,0 +1,22 @@
+/**
+ * ParajanovCS — Pagination
+ * Uses: --ls-gap (ThamanyanLS)
+ *       --bg-light, --bg-dark, --text, --border (SaryanTS)
+ */
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ls-gap, 0.5rem);
+}
+
+.pagination .btn:not(.btn-primary):not(.btn-secondary):not(.btn-neutral):not(.btn-ghost):not(.btn-outline):not(.btn-soft):not(.btn-danger):not(.btn-success):not(.btn-warning):not(.btn-info) {
+  background-color: var(--bg-light, #1a1a1a);
+  color: var(--text, #f5f5f5);
+  border-color: var(--border, #333);
+}
+
+.pagination .btn:not(.btn-primary):not(.btn-secondary):not(.btn-neutral):not(.btn-ghost):not(.btn-outline):not(.btn-soft):not(.btn-danger):not(.btn-success):not(.btn-warning):not(.btn-info):hover:not(:disabled) {
+  background-color: var(--bg-dark, #262626);
+}

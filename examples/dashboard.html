@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ParajanovCS — Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/thamanyanls/dist/thamanyan.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/saryants/dist/saryants.min.js"></script>
+  <script type="module" src="./demo-entry.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@veertoooz/dodo/dist/dodo.min.js"></script>
+</head>
+<body class="dashboard-layout">
+  <div class="ls-d1">
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="navbar-start">
+        <label for="mobile-drawer" class="navbar-toggle" aria-label="Toggle menu"></label>
+        <a href="index.html" class="navbar-brand">ParajanovCS</a>
+        <input class="input input-sm" type="search" placeholder="Search…" style="max-width: 12rem; margin-left: var(--ls-gap);" aria-label="Search" />
+      </div>
+      <div class="navbar-end">
+        <div class="tooltip tooltip-bottom" data-tip="Shortcuts: Ctrl+K">
+          <kbd class="kbd kbd-sm">⌘K</kbd>
+        </div>
+        <div class="dropdown">
+          <button type="button" class="btn btn-ghost btn-sm dropdown-trigger" style="padding: 0.25rem;">
+            <div class="avatar avatar-sm">
+              <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=user" alt="User" />
+            </div>
+            <span style="margin-left: 0.5rem;">Admin</span>
+          </button>
+          <div class="dropdown-content dropdown-end">
+            <a href="#" class="dropdown-item">Profile</a>
+            <a href="#" class="dropdown-item">Settings</a>
+            <hr class="dropdown-divider" />
+            <a href="#" class="dropdown-item">Sign out</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="dashboard-body">
+      <!-- Sidebar -->
+      <aside class="dashboard-sidebar">
+        <ul class="menu">
+          <li><a href="#" class="menu-item menu-item-active">Dashboard</a></li>
+          <li><a href="#" class="menu-item">Analytics</a></li>
+          <li><a href="#" class="menu-item">Reports</a></li>
+          <li><a href="#" class="menu-item">Users</a></li>
+        </ul>
+        <div class="divider divider-muted"></div>
+        <label style="display: flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0; cursor: pointer;">
+          <input type="checkbox" class="toggle toggle-primary" checked />
+          <span>Notifications</span>
+        </label>
+        <div style="margin-top: 0.5rem; padding-top: var(--ls-gap); border-top: 1px solid var(--border);">
+          <div style="font-weight: 500; margin-bottom: 0.5rem;">Quick settings</div>
+          <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; cursor: pointer;">
+            <input type="checkbox" class="checkbox" />
+            <span>Dark mode</span>
+          </label>
+          <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+            <input type="checkbox" class="checkbox" checked />
+            <span>Compact view</span>
+          </label>
+        </div>
+      </aside>
+
+      <!-- Drawer (mobile sidebar) -->
+      <div class="drawer">
+        <input type="checkbox" id="mobile-drawer" />
+        <label for="mobile-drawer" class="drawer-overlay" aria-hidden="true"></label>
+        <div class="drawer-side drawer-side-left">
+          <div class="drawer-content">
+            <h3 style="margin-top: 0;">Menu</h3>
+            <ul class="menu">
+              <li><a href="#" class="menu-item menu-item-active">Dashboard</a></li>
+              <li><a href="#" class="menu-item">Analytics</a></li>
+              <li><a href="#" class="menu-item">Reports</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main content -->
+      <main class="dashboard-content">
+        <div class="breadcrumb dashboard-section">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Dashboard</a></li>
+            <li>Overview</li>
+          </ul>
+        </div>
+
+        <h1 class="dashboard-page-title">Dashboard</h1>
+
+        <!-- Key metrics -->
+        <section class="dashboard-section" aria-labelledby="stats-heading">
+          <h2 id="stats-heading" class="visually-hidden">Key metrics</h2>
+          <div class="dashboard-cards-grid">
+          <div class="card" style="flex: 1; min-width: 0;">
+            <div class="card-body">
+              <div style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.25rem;">Revenue</div>
+              <div style="font-size: 1.5rem; font-weight: 600;">$45,231</div>
+              <div style="font-size: 0.875rem; color: var(--text-muted);">+12% from last month</div>
+            </div>
+          </div>
+          <div class="card" style="flex: 1; min-width: 0;">
+            <div class="card-body">
+              <div style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.25rem;">Users</div>
+              <div style="font-size: 1.5rem; font-weight: 600;">2,350</div>
+              <div style="font-size: 0.875rem; color: var(--text-muted);">+8% from last month</div>
+            </div>
+          </div>
+          <div class="card" style="flex: 1; min-width: 0;">
+            <div class="card-body">
+              <div style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.25rem;">Orders</div>
+              <div style="font-size: 1.5rem; font-weight: 600;">1,234</div>
+              <div style="font-size: 0.875rem; color: var(--text-muted);">+23% from last month</div>
+            </div>
+          </div>
+          <div class="card" style="flex: 1; min-width: 0;">
+            <div class="card-body">
+              <div style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.25rem;">Conversion</div>
+              <div style="font-size: 1.5rem; font-weight: 600;">3.2%</div>
+              <div style="font-size: 0.875rem; color: var(--text-muted);">+0.5% from last month</div>
+            </div>
+          </div>
+        </div>
+        </section>
+
+        <div class="alert alert-success dashboard-section">
+          Welcome back! Your dashboard has been updated with the latest data.
+        </div>
+
+        <!-- Cards grid -->
+        <section class="dashboard-section" aria-labelledby="cards-heading">
+          <h2 id="cards-heading" class="dashboard-section-title">Overview</h2>
+          <div class="dashboard-cards-grid">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">Storage used</h3>
+              <progress class="progress progress-primary" value="68" max="100"></progress>
+              <p style="font-size: 0.875rem; color: var(--text-muted); margin: 0.5rem 0 0;">6.8 GB of 10 GB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">Tasks completed</h3>
+              <progress class="progress progress-success" value="12" max="20"></progress>
+              <p style="font-size: 0.875rem; color: var(--text-muted); margin: 0.5rem 0 0;">12 of 20 tasks</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title">Volume</h3>
+              <input type="range" class="range range-primary" min="0" max="100" value="75" />
+              <p style="font-size: 0.875rem; color: var(--text-muted); margin: 0.5rem 0 0;">75%</p>
+            </div>
+          </div>
+        </div>
+        </section>
+
+        <!-- Data views -->
+        <section class="dashboard-section" aria-labelledby="data-heading">
+          <h2 id="data-heading" class="dashboard-section-title">Data views</h2>
+          <p style="margin: 0;">Overview, Analytics, and Reports are available from the sidebar.</p>
+        </section>
+
+        <!-- Table -->
+        <section class="dashboard-section" aria-labelledby="orders-heading">
+          <h2 id="orders-heading" class="dashboard-section-title">Recent orders</h2>
+          <div class="card" style="overflow: hidden;">
+          <div class="card-body">
+            <div style="overflow-x: auto;">
+              <table class="table table-zebra">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Customer</th>
+                    <th>Status</th>
+                    <th>Amount</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td><a href="#" class="link">Alice Johnson</a></td>
+                    <td><span class="badge badge-success">Completed</span></td>
+                    <td>$124.00</td>
+                    <td><a href="#" class="link link-hover">View</a></td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td><a href="#" class="link">Bob Smith</a></td>
+                    <td><span class="badge badge-info">Processing</span></td>
+                    <td>$89.50</td>
+                    <td><a href="#" class="link link-hover">View</a></td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td><a href="#" class="link">Carol White</a></td>
+                    <td><span class="badge badge-warning">Pending</span></td>
+                    <td>$256.00</td>
+                    <td><a href="#" class="link link-hover">View</a></td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td><a href="#" class="link">David Brown</a></td>
+                    <td><span class="badge badge-danger">Failed</span></td>
+                    <td>$45.00</td>
+                    <td><a href="#" class="link link-hover">View</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="pagination" style="margin-top: var(--ls-gap);">
+              <button type="button" class="btn btn-sm">«</button>
+              <button type="button" class="btn btn-sm btn-primary">1</button>
+              <button type="button" class="btn btn-sm">2</button>
+              <button type="button" class="btn btn-sm">»</button>
+            </div>
+          </div>
+        </div>
+        </section>
+
+        <!-- List + FAQ -->
+        <section class="dashboard-section" aria-labelledby="activity-heading">
+          <h2 id="activity-heading" class="dashboard-section-title">Activity & FAQ</h2>
+          <div class="dashboard-grid-2">
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title" style="margin-bottom: var(--ls-gap);">Recent activity</h3>
+              <ul class="list" style="border: none; padding: 0;">
+                <li class="list-row dashboard-list-item">
+                  <span>10:32</span>
+                  <span>New order #1234</span>
+                </li>
+                <li class="list-row dashboard-list-item">
+                  <span>09:15</span>
+                  <span>User signed up</span>
+                </li>
+                <li class="list-row dashboard-list-item">
+                  <span>08:44</span>
+                  <span>Report generated</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-body">
+              <h3 class="card-title" style="margin-bottom: var(--ls-gap);">FAQ</h3>
+              <div style="display: flex; flex-direction: column; gap: var(--ls-gap);">
+                <div>
+                  <div style="font-weight: 500; margin-bottom: 0.25rem;">How do I export data?</div>
+                  <div style="font-size: 0.875rem; color: var(--text-muted);">Use the Reports tab and click Export. Supports CSV and JSON.</div>
+                </div>
+                <div>
+                  <div style="font-weight: 500; margin-bottom: 0.25rem;">Where are my settings?</div>
+                  <div style="font-size: 0.875rem; color: var(--text-muted);">Click your avatar in the top-right and select Settings.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Modal trigger + Toast -->
+        <section class="dashboard-section" aria-labelledby="actions-heading">
+          <h2 id="actions-heading" class="dashboard-section-title">Actions</h2>
+          <div class="dashboard-actions">
+          <a href="#dashboard-modal" class="btn btn-primary">New Report</a>
+          <span style="color: var(--text-muted); font-size: 0.875rem;">Try notifications:</span>
+          <a href="#toast-demo-success" class="btn btn-success btn-sm">Success</a>
+          <a href="#toast-demo-info" class="btn btn-info btn-sm">Info</a>
+          <a href="#toast-demo-warning" class="btn btn-warning btn-sm">Warning</a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="dashboard-modal" class="modal">
+    <a href="#" class="modal-overlay" aria-label="Close"></a>
+    <div class="modal-box">
+      <div class="modal-header">New Report</div>
+      <a href="#" class="modal-close" aria-label="Close">×</a>
+      <div class="modal-body">
+        <div class="label" style="margin-bottom: var(--ls-gap);">
+          <span class="label-text">Report name</span>
+          <input class="input" type="text" placeholder="Q1 2024 Summary" />
+        </div>
+        <div class="label" style="margin-bottom: var(--ls-gap);">
+          <span class="label-text">Type</span>
+          <select class="select">
+            <option>Analytics</option>
+            <option>Revenue</option>
+            <option>Users</option>
+          </select>
+        </div>
+        <div class="label" style="margin-bottom: var(--ls-gap);">
+          <span class="label-text">Description</span>
+          <textarea class="textarea" placeholder="Optional description…" rows="3"></textarea>
+        </div>
+        <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+          <input type="checkbox" class="checkbox" />
+          <span>Include charts</span>
+        </label>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn btn-ghost">Cancel</a>
+        <button type="button" class="btn btn-primary">Create</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast">
+    <div id="toast-demo-success" class="toast-item toast-success">Report created successfully!</div>
+    <div id="toast-demo-info" class="toast-item toast-info">New data available. Refresh to see updates.</div>
+    <div id="toast-demo-warning" class="toast-item toast-warning">Storage is 80% full. Consider upgrading.</div>
+  </div>
+</body>
+</html>

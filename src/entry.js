@@ -1,0 +1,1 @@
+import "./parajanovcs.css";

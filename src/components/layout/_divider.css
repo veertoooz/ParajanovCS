@@ -1,0 +1,61 @@
+/**
+ * ParajanovCS — Divider
+ * Uses: --ls-gap, --ls-text, --ls-border (ThamanyanLS)
+ *       --border, --border-muted, --text-muted, --primary (SaryanTS)
+ */
+
+/* Default: horizontal line with optional text in middle (e.g. "OR") */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--ls-gap, 0.5rem);
+  width: 100%;
+  font-size: calc(var(--ls-text, 1rem) * 0.875);
+  color: var(--text-muted, #a3a3a3);
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: var(--ls-border, 1px);
+  background-color: var(--border, #333);
+}
+
+/* Horizontal: vertical line between side-by-side content */
+.divider-horizontal {
+  flex: 0 0 auto;
+  width: var(--ls-border, 1px);
+  align-self: stretch;
+  min-height: 1em;
+  background-color: var(--border, #333);
+  gap: 0;
+}
+
+.divider-horizontal::before,
+.divider-horizontal::after {
+  display: none;
+}
+
+/* Variants */
+.divider-primary::before,
+.divider-primary::after {
+  background-color: var(--primary, #6366f1);
+}
+
+.divider-primary {
+  color: var(--primary, #6366f1);
+}
+
+.divider-muted::before,
+.divider-muted::after {
+  background-color: var(--border-muted, #262626);
+}
+
+.divider-horizontal.divider-primary {
+  background-color: var(--primary, #6366f1);
+}
+
+.divider-horizontal.divider-muted {
+  background-color: var(--border-muted, #262626);
+}

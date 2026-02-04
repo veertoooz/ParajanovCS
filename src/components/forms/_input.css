@@ -1,0 +1,81 @@
+/**
+ * ParajanovCS — Input
+ * Uses: --ls-padding, --ls-radius, --ls-text, --ls-border, --ls-space (ThamanyanLS)
+ *       --bg, --bg-light, --text, --text-muted, --border, --primary, --danger (SaryanTS)
+ */
+
+.input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: var(--ls-padding, 0.5rem 1rem);
+  font-size: var(--ls-text, 1rem);
+  font-family: inherit;
+  line-height: 1.5;
+  color: var(--text, #f5f5f5);
+  background-color: var(--bg, #0f0f0f);
+  border: var(--ls-border, 1px) solid var(--border, #333);
+  border-radius: var(--ls-radius, 0.375rem);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.input::placeholder {
+  color: var(--text-muted, #a3a3a3);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary, #6366f1);
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--primary, #6366f1) 15%, transparent);
+}
+
+.input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.input:read-only {
+  background-color: var(--bg-light, #1a1a1a);
+  cursor: default;
+}
+
+.input:-webkit-autofill,
+.input:-webkit-autofill:hover,
+.input:-webkit-autofill:focus,
+.input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px var(--bg, #0f0f0f) inset;
+  -webkit-text-fill-color: var(--text, #f5f5f5);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .input {
+    transition: none;
+  }
+  .input:-webkit-autofill,
+  .input:-webkit-autofill:hover,
+  .input:-webkit-autofill:focus,
+  .input:-webkit-autofill:active {
+    transition: none;
+  }
+}
+
+.input[aria-invalid="true"] {
+  border-color: var(--danger, #ef4444);
+}
+
+.input[aria-invalid="true"]:focus {
+  box-shadow: 0 0 0 3px color-mix(in oklch, var(--danger, #ef4444) 15%, transparent);
+}
+
+/* Sizes */
+.input-sm {
+  padding: calc(var(--ls-space, 1rem) * 0.25) calc(var(--ls-space, 1rem) * 0.5);
+  font-size: calc(var(--ls-text, 1rem) * 0.875);
+}
+
+.input-lg {
+  padding: calc(var(--ls-space, 1rem) * 0.75) calc(var(--ls-space, 1rem) * 1.5);
+  font-size: calc(var(--ls-text, 1rem) * 1.125);
+}

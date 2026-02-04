@@ -1,0 +1,52 @@
+/**
+ * ParajanovCS — Component System
+ * UI components using ThamanyanLS (sizes) and SaryanTS (colors)
+ * https://github.com/veertoooz/ParajanovCS
+ */
+
+@import "./base/_base.css";
+
+/* forms */
+@import "./components/forms/_button.css";
+@import "./components/forms/_input.css";
+@import "./components/forms/_checkbox.css";
+@import "./components/forms/_radio.css";
+@import "./components/forms/_select.css";
+@import "./components/forms/_textarea.css";
+@import "./components/forms/_label.css";
+@import "./components/forms/_fieldset.css";
+@import "./components/forms/_file-input.css";
+@import "./components/forms/_toggle.css";
+
+/* layout */
+@import "./components/layout/_card.css";
+@import "./components/layout/_divider.css";
+@import "./components/layout/_list.css";
+@import "./components/layout/_table.css";
+
+/* feedback */
+@import "./components/feedback/_alert.css";
+@import "./components/feedback/_badge.css";
+@import "./components/feedback/_progress.css";
+@import "./components/feedback/_spinner.css";
+@import "./components/feedback/_skeleton.css";
+@import "./components/feedback/_toast.css";
+
+/* overlay */
+@import "./components/overlay/_modal.css";
+@import "./components/overlay/_dropdown.css";
+@import "./components/overlay/_tooltip.css";
+@import "./components/overlay/_drawer.css";
+
+/* navigation */
+@import "./components/navigation/_breadcrumb.css";
+@import "./components/navigation/_menu.css";
+@import "./components/navigation/_navbar.css";
+@import "./components/navigation/_pagination.css";
+
+/* misc */
+@import "./components/misc/_avatar.css";
+@import "./components/misc/_kbd.css";
+@import "./components/misc/_link.css";
+@import "./components/misc/_range.css";
+@import "./components/misc/_hero.css";

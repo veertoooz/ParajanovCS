@@ -1,0 +1,78 @@
+/**
+ * ParajanovCS — Toggle
+ * Switch-style checkbox. Uses: --ls-space, --ls-radius (ThamanyanLS)
+ *       --primary, --secondary, --border, --bg (SaryanTS)
+ */
+
+.toggle {
+  --toggle-w: calc(var(--ls-space, 1rem) * 2.5);
+  --toggle-h: calc(var(--ls-space, 1rem) * 1.25);
+  --toggle-knob: calc(var(--ls-space, 1rem) * 1);
+  width: var(--toggle-w);
+  height: var(--toggle-h);
+  min-width: var(--toggle-w);
+  border: none;
+  border-radius: var(--ls-radius, 0.375rem);
+  background-color: var(--border, #333);
+  background-image: radial-gradient(
+    circle at center,
+    var(--bg, #0f0f0f) calc(var(--toggle-knob) / 2),
+    transparent calc(var(--toggle-knob) / 2)
+  );
+  background-size: var(--toggle-knob) var(--toggle-knob);
+  background-repeat: no-repeat;
+  background-position: calc(var(--toggle-knob) / 2) center;
+  cursor: pointer;
+  appearance: none;
+  flex-shrink: 0;
+  transition: background-color 0.2s, background-position 0.2s;
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--primary, #6366f1);
+  outline-offset: 2px;
+}
+
+.toggle:checked {
+  background-color: var(--primary, #6366f1);
+  background-position: calc(100% - var(--toggle-knob) / 2) center;
+}
+
+.toggle:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Color variants */
+.toggle-primary:checked {
+  background-color: var(--primary, #6366f1);
+}
+
+.toggle-secondary:checked {
+  background-color: var(--secondary, #8b5cf6);
+}
+
+.toggle-success:checked {
+  background-color: var(--success, #22c55e);
+}
+
+.toggle-warning:checked {
+  background-color: var(--warning, #eab308);
+}
+
+.toggle-danger:checked {
+  background-color: var(--danger, #ef4444);
+}
+
+/* Sizes */
+.toggle-sm {
+  --toggle-w: calc(var(--ls-space, 1rem) * 2);
+  --toggle-h: calc(var(--ls-space, 1rem) * 1);
+  --toggle-knob: calc(var(--ls-space, 1rem) * 0.75);
+}
+
+.toggle-lg {
+  --toggle-w: calc(var(--ls-space, 1rem) * 3);
+  --toggle-h: calc(var(--ls-space, 1rem) * 1.5);
+  --toggle-knob: calc(var(--ls-space, 1rem) * 1.25);
+}

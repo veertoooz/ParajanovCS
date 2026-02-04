@@ -1,0 +1,50 @@
+/**
+ * ParajanovCS — Table
+ * Styled table. Uses: --ls-padding, --ls-border (ThamanyanLS)
+ *       --border, --bg, --text, --text-muted (SaryanTS)
+ */
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--ls-text, 1rem);
+}
+
+.table th,
+.table td {
+  padding: var(--ls-padding, 0.5rem 1rem);
+  border-bottom: var(--ls-border, 1px) solid var(--border, #333);
+  text-align: left;
+  transition: background-color 0.15s ease;
+}
+
+.table th {
+  background-color: var(--bg-dark, color-mix(in oklch, var(--border, #333) 12%, transparent));
+  color: var(--text-muted, #888);
+  font-weight: 600;
+}
+
+.table tbody tr:hover {
+  background-color: color-mix(in oklch, var(--border, #333) 15%, transparent);
+}
+
+/* Zebra stripes */
+.table-zebra tbody tr:nth-child(even) {
+  background-color: color-mix(in oklch, var(--border, #333) 8%, transparent);
+}
+
+.table-zebra tbody tr:nth-child(even):hover {
+  background-color: color-mix(in oklch, var(--border, #333) 15%, transparent);
+}
+
+/* Sizes */
+.table-sm th,
+.table-sm td {
+  padding: calc(var(--ls-space, 1rem) * 0.25) calc(var(--ls-space, 1rem) * 0.5);
+}
+
+.table-lg th,
+.table-lg td {
+  padding: calc(var(--ls-space, 1rem) * 0.75) calc(var(--ls-space, 1rem) * 1.25);
+}

@@ -1,0 +1,70 @@
+/**
+ * ParajanovCS — Card
+ * Uses: --ls-padding, --ls-radius, --ls-gap, --ls-border (ThamanyanLS)
+ *       --bg-light, --text, --border, --glass-bg, --glass-border (SaryanTS)
+ *       --shadow (ParajanovCS)
+ */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-light, #1a1a1a);
+  border: var(--ls-border, 1px) solid var(--border, #333);
+  border-radius: var(--ls-radius, 0.375rem);
+  box-shadow: var(--shadow, 0 1px 3px rgba(0, 0, 0, 0.1));
+  overflow: hidden;
+}
+
+.card-header {
+  flex-shrink: 0;
+  padding: var(--ls-padding, 0.5rem 1rem);
+  font-size: calc(var(--ls-text, 1rem) * 1.25);
+  font-weight: 600;
+  color: var(--text, #f5f5f5);
+  border-bottom: var(--ls-border, 1px) solid var(--border, #333);
+}
+
+.card-body {
+  flex: 1;
+  min-height: 0;
+  padding: var(--ls-padding, 0.5rem 1rem);
+  display: flex;
+  flex-direction: column;
+  gap: var(--ls-gap, 0.5rem);
+}
+
+.card-title {
+  font-size: calc(var(--ls-text, 1rem) * 1.25);
+  font-weight: 600;
+  color: var(--text, #f5f5f5);
+}
+
+.card-actions {
+  display: flex;
+  gap: var(--ls-gap, 0.5rem);
+  margin-top: var(--ls-gap, 0.5rem);
+}
+
+.card-footer {
+  flex-shrink: 0;
+  display: flex;
+  gap: var(--ls-gap, 0.5rem);
+  padding: var(--ls-padding, 0.5rem 1rem);
+  border-top: var(--ls-border, 1px) solid var(--border, #333);
+}
+
+/* Variants */
+.card-bordered {
+  border-width: var(--ls-border, 1px);
+  border-color: var(--border, #333);
+}
+
+.card-flat {
+  box-shadow: none;
+}
+
+.card-glass {
+  background-color: var(--glass-bg, rgba(26, 26, 26, 0.65));
+  border-color: var(--glass-border, rgba(51, 51, 51, 0.5));
+  backdrop-filter: blur(8px);
+}

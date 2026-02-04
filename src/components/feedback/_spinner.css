@@ -1,0 +1,46 @@
+/**
+ * ParajanovCS — Spinner
+ * Loading indicator. Uses: --ls-space (ThamanyanLS)
+ *       --primary, --secondary, --text-muted (SaryanTS)
+ */
+
+@keyframes spinner-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  display: inline-block;
+  width: calc(var(--ls-space, 1rem) * 1.25);
+  height: calc(var(--ls-space, 1rem) * 1.25);
+  border: 2px solid var(--text-muted, #666);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spinner-spin 0.8s linear infinite;
+  vertical-align: middle;
+}
+
+/* Color variants */
+.spinner-primary {
+  border-color: var(--primary, #6366f1);
+  border-top-color: transparent;
+}
+
+.spinner-secondary {
+  border-color: var(--secondary, #8b5cf6);
+  border-top-color: transparent;
+}
+
+/* Sizes */
+.spinner-sm {
+  width: calc(var(--ls-space, 1rem) * 0.75);
+  height: calc(var(--ls-space, 1rem) * 0.75);
+  border-width: 1.5px;
+}
+
+.spinner-lg {
+  width: calc(var(--ls-space, 1rem) * 2);
+  height: calc(var(--ls-space, 1rem) * 2);
+  border-width: 3px;
+}

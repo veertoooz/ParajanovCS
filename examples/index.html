@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ParajanovCS — Demo</title>
+  <!-- 1. ThamanyanLS (sizes) -->
+  <script src="https://cdn.jsdelivr.net/npm/thamanyanls/dist/thamanyan.js"></script>
+  <!-- 2. SaryanTS (colors) -->
+  <script src="https://cdn.jsdelivr.net/npm/saryants/dist/saryants.min.js"></script>
+  <!-- 3. ParajanovCS (components) -->
+  <script type="module" src="./demo-entry.js"></script>
+  <!-- 4. Dodo (optional editor) -->
+  <script src="https://cdn.jsdelivr.net/npm/@veertoooz/dodo/dist/dodo.min.js"></script>
+</head>
+<body style="padding: 2rem; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); max-width: 48rem; margin: 0 auto;">
+  <div class="ls-d1">
+  <h1 style="margin-bottom: 1rem;">ParajanovCS</h1>
+  <p style="color: var(--text-muted); margin-bottom: 2rem;">Professional component system — Button, Input, Card, Alert, Badge, Label, Textarea, Select, Checkbox, Radio, Divider, Progress, Toggle, Link, Spinner, Table, Breadcrumb, Fieldset, File input, Avatar, Skeleton, Pagination, Range, Kbd, List, Modal, Dropdown, Tooltip, Menu, Drawer, Navbar, Hero, Toast. <a href="dashboard.html" class="link link-primary">Example Dashboard</a> — <a href="hiphop.html" class="link link-primary">90s Hip-Hop</a> — <em>5 clicks anywhere to open theme editor.</em></p>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Button</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem;">
+      <button class="btn btn-primary">Primary</button>
+      <button class="btn btn-secondary">Secondary</button>
+      <button class="btn btn-neutral">Neutral</button>
+      <button class="btn btn-ghost">Ghost</button>
+      <button class="btn btn-soft btn-primary">Soft</button>
+      <button class="btn btn-danger">Danger</button>
+      <button class="btn btn-success">Success</button>
+      <button class="btn btn-warning">Warning</button>
+      <button class="btn btn-info">Info</button>
+      <button class="btn btn-outline">Outline</button>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+      <button class="btn btn-primary btn-xs">XS</button>
+      <button class="btn btn-primary btn-sm">Small</button>
+      <button class="btn btn-primary">Default</button>
+      <button class="btn btn-primary btn-lg">Large</button>
+      <button class="btn btn-primary btn-xl">XL</button>
+      <button class="btn btn-primary btn-block" style="max-width: 12rem;">Block</button>
+      <button class="btn btn-primary btn-circle" aria-label="Circle">+</button>
+      <button class="btn btn-primary" disabled>Disabled</button>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Input</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem; max-width: 20rem;">
+      <input class="input" type="text" placeholder="Default input" />
+      <input class="input input-sm" type="text" placeholder="Small input" />
+      <input class="input input-lg" type="text" placeholder="Large input" />
+      <input class="input" type="text" placeholder="Invalid" aria-invalid="true" />
+      <input class="input" type="text" placeholder="Disabled" disabled value="Cannot edit" />
+      <input class="input" type="text" placeholder="Read-only" readonly value="Display only" />
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Card</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+      <div class="card" style="max-width: 16rem;">
+        <div class="card-body">
+          <h3 class="card-title">Card title</h3>
+          <p>Card content goes here. Uses ThamanyanLS and SaryanTS tokens.</p>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-sm">Action</button>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="max-width: 16rem;">
+        <div class="card-header">Card with header</div>
+        <div class="card-body">
+          <p>Content area. Header and footer use borders.</p>
+        </div>
+        <div class="card-footer">
+          <button class="btn btn-ghost btn-sm">Cancel</button>
+          <button class="btn btn-primary btn-sm">Save</button>
+        </div>
+      </div>
+      <div class="card card-glass" style="max-width: 16rem;">
+        <div class="card-body">
+          <h3 class="card-title">Glass card</h3>
+          <p>With glass effect.</p>
+        </div>
+      </div>
+      <div class="card card-flat" style="max-width: 16rem;">
+        <div class="card-body">
+          <h3 class="card-title">Flat card</h3>
+          <p>No shadow. For nested or dense layouts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Alert</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+      <div class="alert alert-info">Info alert message.</div>
+      <div class="alert alert-success">Success alert message.</div>
+      <div class="alert alert-warning">Warning alert message.</div>
+      <div class="alert alert-danger">Danger alert message.</div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Badge</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+      <span class="badge badge-primary">Primary</span>
+      <span class="badge badge-secondary">Secondary</span>
+      <span class="badge badge-success">Success</span>
+      <span class="badge badge-warning">Warning</span>
+      <span class="badge badge-danger">Danger</span>
+      <span class="badge badge-info">Info</span>
+      <span class="badge badge-ghost">Ghost</span>
+      <span class="badge badge-outline">Outline</span>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Label</h2>
+    <div class="label" style="max-width: 20rem;">
+      <span class="label-text">Email</span>
+      <input class="input" type="email" placeholder="you@example.com" />
+      <span class="label-alt">We'll never share your email.</span>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Textarea</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem; max-width: 20rem;">
+      <textarea class="textarea" placeholder="Bio"></textarea>
+      <textarea class="textarea textarea-sm" placeholder="Small"></textarea>
+      <textarea class="textarea textarea-lg" placeholder="Large"></textarea>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Select</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem; max-width: 20rem;">
+      <select class="select">
+        <option>Option 1</option>
+        <option>Option 2</option>
+        <option>Option 3</option>
+      </select>
+      <select class="select select-sm">
+        <option>Small</option>
+      </select>
+      <select class="select select-lg">
+        <option>Large</option>
+      </select>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Checkbox</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="checkbox" class="checkbox" checked />
+        <span>Default</span>
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="checkbox" class="checkbox checkbox-primary" />
+        <span>Primary</span>
+      </label>
+      <input type="checkbox" class="checkbox checkbox-sm" checked />
+      <input type="checkbox" class="checkbox checkbox-lg" />
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Radio</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="radio" name="demo-radio" class="radio" checked />
+        <span>Option A</span>
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="radio" name="demo-radio" class="radio" />
+        <span>Option B</span>
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="radio" name="demo-radio" class="radio radio-primary" />
+        <span>Primary</span>
+      </label>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Divider</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+      <div class="divider">OR</div>
+      <div class="divider divider-primary">Primary</div>
+      <div class="divider divider-muted"></div>
+      <div style="display: flex; align-items: stretch; gap: 0; height: 4rem;">
+        <div style="flex: 1; background: var(--bg-light); border-radius: var(--ls-radius); display: flex; align-items: center; justify-content: center;">Left</div>
+        <div class="divider divider-horizontal"></div>
+        <div style="flex: 1; background: var(--bg-light); border-radius: var(--ls-radius); display: flex; align-items: center; justify-content: center;">Right</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Progress</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem; max-width: 20rem;">
+      <progress class="progress progress-primary" value="70" max="100"></progress>
+      <progress class="progress progress-success" value="40" max="100"></progress>
+      <progress class="progress progress-warning" value="60" max="100"></progress>
+      <progress class="progress progress-danger" value="90" max="100"></progress>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Toggle</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="checkbox" class="toggle" checked />
+        <span>Default</span>
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="checkbox" class="toggle toggle-primary" />
+        <span>Primary</span>
+      </label>
+      <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+        <input type="checkbox" class="toggle toggle-secondary" checked />
+        <span>Secondary</span>
+      </label>
+      <input type="checkbox" class="toggle toggle-sm" checked />
+      <input type="checkbox" class="toggle toggle-lg" />
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Link</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+      <a href="#" class="link">Default link</a>
+      <a href="#" class="link link-primary">Primary</a>
+      <a href="#" class="link link-secondary">Secondary</a>
+      <a href="#" class="link link-hover">Hover underline</a>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Spinner</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;">
+      <span class="spinner"></span>
+      <span class="spinner spinner-sm"></span>
+      <span class="spinner spinner-lg"></span>
+      <span class="spinner spinner-primary"></span>
+      <span class="spinner spinner-secondary"></span>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Table</h2>
+    <div style="overflow-x: auto;">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Role</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Alice</td>
+            <td>Admin</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Bob</td>
+            <td>Editor</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Carol</td>
+            <td>Viewer</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--text-muted);">Zebra:</p>
+    <div style="overflow-x: auto;">
+      <table class="table table-zebra">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Row 1</td></tr>
+          <tr><td>2</td><td>Row 2</td></tr>
+          <tr><td>3</td><td>Row 3</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Breadcrumb</h2>
+    <div class="breadcrumb">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Documents</a></li>
+        <li>Add Document</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Fieldset</h2>
+    <fieldset class="fieldset fieldset-bordered" style="max-width: 20rem;">
+      <legend class="fieldset-legend">Page details</legend>
+      <div class="label">
+        <span class="label-text">Title</span>
+        <input class="input" type="text" placeholder="My awesome page" />
+      </div>
+      <div class="label">
+        <span class="label-text">Slug</span>
+        <input class="input" type="text" placeholder="my-awesome-page" />
+      </div>
+    </fieldset>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">File input</h2>
+    <div style="display: flex; flex-direction: column; gap: 0.5rem; max-width: 20rem;">
+      <input type="file" class="file-input" />
+      <input type="file" class="file-input file-input-sm" />
+      <input type="file" class="file-input file-input-lg" />
+      <input type="file" class="file-input file-input-primary" />
+      <input type="file" class="file-input file-input-ghost" />
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Avatar</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end;">
+      <div class="avatar avatar-sm">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=1" alt="Avatar" />
+      </div>
+      <div class="avatar avatar-md">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=2" alt="Avatar" />
+      </div>
+      <div class="avatar avatar-lg">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=3" alt="Avatar" />
+      </div>
+      <div class="avatar avatar-placeholder avatar-md">
+        <span>JD</span>
+      </div>
+      <div class="avatar avatar-placeholder avatar-rounded avatar-lg">
+        <span>AI</span>
+      </div>
+      <div class="avatar avatar-online avatar-md">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=4" alt="Online" />
+      </div>
+      <div class="avatar avatar-offline avatar-md">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=5" alt="Offline" />
+      </div>
+    </div>
+    <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--text-muted);">Avatar group:</p>
+    <div class="avatar-group" style="margin-top: 0.5rem;">
+      <div class="avatar avatar-sm">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=a" alt="" />
+      </div>
+      <div class="avatar avatar-sm">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=b" alt="" />
+      </div>
+      <div class="avatar avatar-sm">
+        <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=c" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Skeleton</h2>
+    <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 20rem;">
+      <div class="skeleton" style="height: 4rem; width: 100%;"></div>
+      <div style="display: flex; align-items: center; gap: 0.75rem;">
+        <div class="skeleton" style="height: 2.5rem; width: 2.5rem; border-radius: 50%;"></div>
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 0.5rem;">
+          <div class="skeleton" style="height: 0.75rem; width: 5rem;"></div>
+          <div class="skeleton" style="height: 0.75rem; width: 7rem;"></div>
+        </div>
+      </div>
+      <span class="skeleton skeleton-text">AI is thinking harder...</span>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Pagination</h2>
+    <div class="pagination">
+      <button type="button" class="btn btn-sm">«</button>
+      <button type="button" class="btn btn-sm btn-primary">1</button>
+      <button type="button" class="btn btn-sm">2</button>
+      <button type="button" class="btn btn-sm">3</button>
+      <button type="button" class="btn btn-sm">»</button>
+    </div>
+    <p style="margin-top: 0.75rem; font-size: 0.875rem; color: var(--text-muted);">With prev/next:</p>
+    <div class="pagination" style="margin-top: 0.5rem;">
+      <button type="button" class="btn btn-sm btn-outline">Previous</button>
+      <button type="button" class="btn btn-sm btn-outline">Next</button>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Range</h2>
+    <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 20rem;">
+      <input type="range" class="range range-primary" min="0" max="100" value="50" />
+      <input type="range" class="range range-success range-sm" min="0" max="100" value="30" />
+      <input type="range" class="range range-warning range-lg" min="0" max="100" value="70" />
+      <input type="range" class="range range-danger" min="0" max="100" value="90" />
+      <input type="range" class="range range-primary" min="0" max="100" value="25" disabled />
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Kbd</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+      <kbd class="kbd">Ctrl</kbd>
+      <kbd class="kbd">S</kbd>
+      <kbd class="kbd">Enter</kbd>
+      <kbd class="kbd kbd-sm">Esc</kbd>
+      <kbd class="kbd kbd-lg">Shift</kbd>
+      <span style="color: var(--text-muted);">Save: <kbd class="kbd">Ctrl</kbd> + <kbd class="kbd">S</kbd></span>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">List</h2>
+    <ul class="list" style="border: 1px solid var(--border); border-radius: var(--ls-radius); padding: 0 var(--ls-gap);">
+      <li class="list-row">
+        <span>#</span>
+        <span>Song Title</span>
+        <span>Duration</span>
+      </li>
+      <li class="list-row">
+        <span>1</span>
+        <span>First Track</span>
+        <span>3:42</span>
+      </li>
+      <li class="list-row">
+        <span>2</span>
+        <span>Second Track</span>
+        <span>4:15</span>
+      </li>
+      <li class="list-row">
+        <span>3</span>
+        <span>Third Track</span>
+        <span>2:58</span>
+      </li>
+    </ul>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Modal</h2>
+    <a href="#demo-modal" class="btn btn-primary">Open Modal</a>
+    <div id="demo-modal" class="modal">
+      <a href="#" class="modal-overlay" aria-label="Close"></a>
+      <div class="modal-box">
+        <div class="modal-header">Modal Title</div>
+        <a href="#" class="modal-close" aria-label="Close">×</a>
+        <div class="modal-body">
+          <p>Modal content goes here. Click outside or the × to close (link to #).</p>
+        </div>
+        <div class="modal-footer">
+          <a href="#" class="btn btn-ghost">Cancel</a>
+          <button type="button" class="btn btn-primary">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Dropdown</h2>
+    <div class="dropdown">
+      <button type="button" class="btn btn-primary dropdown-trigger">
+        Dropdown <span>▼</span>
+      </button>
+      <div class="dropdown-content">
+        <a href="#" class="dropdown-item">Action 1</a>
+        <a href="#" class="dropdown-item">Action 2</a>
+        <hr class="dropdown-divider" />
+        <a href="#" class="dropdown-item">Action 3</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Tooltip</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+      <span class="tooltip tooltip-top" data-tip="Tooltip on top">
+        <button type="button" class="btn btn-ghost">Hover me (top)</button>
+      </span>
+      <span class="tooltip tooltip-bottom" data-tip="Tooltip on bottom">
+        <button type="button" class="btn btn-ghost">Hover me (bottom)</button>
+      </span>
+      <span class="tooltip tooltip-left" data-tip="Tooltip left">
+        <button type="button" class="btn btn-ghost">Hover me (left)</button>
+      </span>
+      <span class="tooltip tooltip-right" data-tip="Tooltip right">
+        <button type="button" class="btn btn-ghost">Hover me (right)</button>
+      </span>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Menu</h2>
+    <ul class="menu" style="border: 1px solid var(--border); border-radius: var(--ls-radius); max-width: 12rem;">
+      <li><a href="#" class="menu-item">Profile</a></li>
+      <li><a href="#" class="menu-item menu-item-active">Settings</a></li>
+      <li><a href="#" class="menu-item">Help</a></li>
+      <li><hr class="menu-divider" /></li>
+      <li><a href="#" class="menu-item">Sign out</a></li>
+    </ul>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Drawer</h2>
+    <label class="btn btn-primary" for="demo-drawer">Open Drawer</label>
+    <div class="drawer">
+      <input type="checkbox" id="demo-drawer" />
+      <label for="demo-drawer" class="drawer-overlay" aria-hidden="true"></label>
+      <div class="drawer-side drawer-side-left">
+        <div class="drawer-content">
+          <h3 style="margin-top: 0;">Drawer Title</h3>
+          <p>Drawer content. Click overlay to close.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Navbar</h2>
+    <nav class="navbar">
+      <div class="navbar-start">
+        <a href="#" class="navbar-brand">Brand</a>
+      </div>
+      <div class="navbar-center" style="display: none;">
+        <a href="#" class="link">Link</a>
+      </div>
+      <div class="navbar-menu">
+        <a href="#" class="navbar-link">Home</a>
+        <a href="#" class="navbar-link">About</a>
+        <a href="#" class="navbar-link">Contact</a>
+      </div>
+      <div class="navbar-end">
+        <button type="button" class="btn btn-primary btn-sm">Sign in</button>
+      </div>
+    </nav>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Hero</h2>
+    <div class="hero" style="background: var(--bg-light); border-radius: var(--ls-radius); border: 1px solid var(--border);">
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome</h1>
+        <p class="hero-subtitle">Build beautiful UIs with ParajanovCS, ThamanyanLS, and SaryanTS.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary">Get Started</button>
+          <button type="button" class="btn btn-outline">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="margin-bottom: 2rem;">
+    <h2 style="font-size: 1.25rem; margin-bottom: 0.75rem;">Toast</h2>
+    <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.5rem;">Click to show toast (uses :target).</p>
+    <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+      <a href="#toast-success" class="btn btn-success btn-sm">Success</a>
+      <a href="#toast-info" class="btn btn-info btn-sm">Info</a>
+      <a href="#toast-warning" class="btn btn-warning btn-sm">Warning</a>
+      <a href="#toast-danger" class="btn btn-danger btn-sm">Danger</a>
+    </div>
+    <div class="toast">
+      <div id="toast-success" class="toast-item toast-success">Success! Your changes were saved.</div>
+      <div id="toast-info" class="toast-item toast-info">Info: Check your inbox.</div>
+      <div id="toast-warning" class="toast-item toast-warning">Warning: Session expires soon.</div>
+      <div id="toast-danger" class="toast-item toast-danger">Error: Something went wrong.</div>
+    </div>
+  </section>
+  </div>
+</body>
+</html>

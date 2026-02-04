@@ -1,0 +1,55 @@
+/**
+ * ParajanovCS — Link
+ * Styled anchor. Uses: --primary, --secondary, etc. (SaryanTS)
+ */
+
+.link {
+  color: var(--primary, #6366f1);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+  transition: color 0.15s, opacity 0.15s;
+}
+
+.link:hover {
+  opacity: 0.85;
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--primary, #6366f1);
+  outline-offset: 2px;
+}
+
+/* Color variants */
+.link-primary {
+  color: var(--primary, #6366f1);
+}
+
+.link-secondary {
+  color: var(--secondary, #8b5cf6);
+}
+
+.link-success {
+  color: var(--success, #22c55e);
+}
+
+.link-info {
+  color: var(--info, #0ea5e9);
+}
+
+.link-warning {
+  color: var(--warning, #eab308);
+}
+
+.link-danger {
+  color: var(--danger, #ef4444);
+}
+
+/* Underline only on hover */
+.link-hover {
+  text-decoration: none;
+}
+
+.link-hover:hover {
+  text-decoration: underline;
+}

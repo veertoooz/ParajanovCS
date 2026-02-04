@@ -1,0 +1,128 @@
+/**
+ * ParajanovCS — Dashboard layout
+ * Scoped styles for dashboard.html
+ */
+.dashboard-layout {
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.dashboard-sidebar {
+  width: 16rem;
+  flex-shrink: 0;
+  padding: var(--ls-space, 1rem);
+  border-right: var(--ls-border, 1px) solid var(--border, #333);
+  background: var(--bg-light, color-mix(in oklch, var(--border, #333) 8%, transparent));
+}
+
+.dashboard-content {
+  flex: 1;
+  padding: var(--ls-space, 1rem);
+  overflow-y: auto;
+  max-width: 64rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.dashboard-section {
+  margin-bottom: var(--ls-space);
+}
+
+.dashboard-section:last-child {
+  margin-bottom: 0;
+}
+
+.dashboard-page-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 var(--ls-space);
+}
+
+.dashboard-section-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 calc(var(--ls-gap, 0.5rem) * 2);
+  padding-bottom: var(--ls-gap);
+  border-bottom: 1px solid var(--border, #333);
+}
+
+.dashboard-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: var(--ls-gap, 0.5rem);
+}
+
+.dashboard-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--ls-space);
+}
+
+.dashboard-list-item {
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0;
+}
+
+.dashboard-list-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: var(--ls-gap);
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 768px) {
+  .dashboard-sidebar {
+    display: none;
+  }
+  .drawer-side {
+    width: 16rem;
+  }
+  .navbar-toggle {
+    display: block !important;
+  }
+  .navbar .input {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) {
+  .navbar-toggle {
+    display: none !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
